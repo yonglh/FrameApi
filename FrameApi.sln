@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameApi", "FrameApi\FrameApi.csproj", "{F22F20AA-E40A-47F7-B3EF-80CD47384099}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameApi.Tests", "FrameApi.Tests\FrameApi.Tests.csproj", "{0C8FD572-433E-4E37-ACEB-B43F5811D426}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F22F20AA-E40A-47F7-B3EF-80CD47384099}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F22F20AA-E40A-47F7-B3EF-80CD47384099}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F22F20AA-E40A-47F7-B3EF-80CD47384099}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F22F20AA-E40A-47F7-B3EF-80CD47384099}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C8FD572-433E-4E37-ACEB-B43F5811D426}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C8FD572-433E-4E37-ACEB-B43F5811D426}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C8FD572-433E-4E37-ACEB-B43F5811D426}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C8FD572-433E-4E37-ACEB-B43F5811D426}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
